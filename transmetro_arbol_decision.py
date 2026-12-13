@@ -47,10 +47,7 @@ def cargar_datos(ruta: str = RUTA_DATASET) -> pd.DataFrame:
 
 
 def entrenar_y_evaluar_modelo(df: pd.DataFrame) -> Pipeline:
-    """
-    Entrena un Árbol de Decisión (criterio Entropía / Ganancia de Información, Cap. 17)
-    sobre los datos cargados del CSV y reporta métricas de desempeño y reglas inducidas.
-    """
+    
     columnas_categoricas = [
         "estacion_origen",
         "estacion_destino",
