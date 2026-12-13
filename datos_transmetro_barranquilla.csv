@@ -1,0 +1,301 @@
+id_viaje,estacion_origen,estacion_destino,linea,franja_horaria,dia_semana,requiere_transbordo,afluencia_pct,clima,tiempo_base_min,estado_viaje
+TM-0001,Joe Arroyo,La Catedral,R1,Pico_Manana,Domingo_Festivo,0,45,Despejado,7,Normal
+TM-0002,Joaquin Barrios Polo,Olaya Herrera,B1,Pico_Tarde,Sabado,1,56,Despejado,5,Normal
+TM-0003,Joaquin Barrios Polo,Olaya Herrera,B1,Nocturna,Laboral,1,34,Lluvia_Moderada,5,Normal
+TM-0004,Chiquinquira,Joaquin Barrios Polo,R1,Pico_Manana,Laboral,0,79,Lluvia_Moderada,6,Retrasado
+TM-0005,La Catedral,Parque Cultural del Caribe,R1,Pico_Manana,Domingo_Festivo,0,60,Lluvia_Moderada,4,Normal
+TM-0006,Joe Arroyo,Hospital,R1,Pico_Manana,Laboral,0,84,Despejado,16,Normal
+TM-0007,Joe Arroyo,La Union,R1-B1,Nocturna,Laboral,1,36,Despejado,35,Normal
+TM-0008,Joe Arroyo,Hospital,R1,Valle,Laboral,0,51,Despejado,16,Normal
+TM-0009,Joe Arroyo,La Union,R1-B1,Pico_Tarde,Sabado,1,58,Despejado,35,Retrasado
+TM-0010,Chiquinquira,Joaquin Barrios Polo,R1,Pico_Manana,Laboral,0,82,Despejado,6,Normal
+TM-0011,Hospital,La Union,R1-B1,Valle,Sabado,1,15,Despejado,19,Normal
+TM-0012,Parque Cultural del Caribe,Hospital,R1,Pico_Manana,Laboral,0,94,Despejado,5,Retrasado
+TM-0013,Chiquinquira,Joaquin Barrios Polo,R1,Pico_Manana,Laboral,0,81,Lluvia_Moderada,6,Retrasado
+TM-0014,Joaquin Barrios Polo,Olaya Herrera,B1,Pico_Manana,Laboral,1,75,Despejado,5,Retrasado
+TM-0015,Joe Arroyo,La Union,R1-B1,Pico_Manana,Domingo_Festivo,1,55,Despejado,35,Retrasado
+TM-0016,Hospital,La Union,R1-B1,Valle,Sabado,1,31,Despejado,19,Normal
+TM-0017,Joe Arroyo,La Union,R1-B1,Pico_Manana,Sabado,1,61,Despejado,35,Retrasado
+TM-0018,La Catedral,Parque Cultural del Caribe,R1,Pico_Tarde,Laboral,0,80,Despejado,4,Normal
+TM-0019,Joe Arroyo,La Union,R1-B1,Pico_Tarde,Laboral,1,75,Despejado,35,Retrasado
+TM-0020,Olaya Herrera,La Union,B1,Pico_Manana,Laboral,0,70,Despejado,4,Normal
+TM-0021,Hospital,Chiquinquira,R1,Pico_Tarde,Laboral,0,76,Arroyo_Alerta,4,Retrasado
+TM-0022,Parque Cultural del Caribe,Hospital,R1,Pico_Manana,Laboral,0,76,Despejado,5,Retrasado
+TM-0023,La Catedral,Parque Cultural del Caribe,R1,Valle,Laboral,0,39,Despejado,4,Normal
+TM-0024,Chiquinquira,Joaquin Barrios Polo,R1,Pico_Tarde,Sabado,0,65,Despejado,6,Normal
+TM-0025,La Catedral,Parque Cultural del Caribe,R1,Pico_Tarde,Laboral,0,82,Despejado,4,Normal
+TM-0026,La Catedral,Parque Cultural del Caribe,R1,Valle,Laboral,0,33,Despejado,4,Normal
+TM-0027,Joe Arroyo,Hospital,R1,Nocturna,Laboral,0,36,Despejado,16,Normal
+TM-0028,Parque Cultural del Caribe,Hospital,R1,Nocturna,Laboral,0,38,Lluvia_Moderada,5,Normal
+TM-0029,Parque Cultural del Caribe,Hospital,R1,Pico_Manana,Domingo_Festivo,0,43,Despejado,5,Normal
+TM-0030,Hospital,La Union,R1-B1,Valle,Laboral,1,43,Despejado,19,Normal
+TM-0031,Hospital,Chiquinquira,R1,Nocturna,Laboral,0,15,Despejado,4,Normal
+TM-0032,Olaya Herrera,La Union,B1,Valle,Sabado,0,31,Lluvia_Moderada,4,Normal
+TM-0033,Hospital,Chiquinquira,R1,Nocturna,Laboral,0,22,Despejado,4,Normal
+TM-0034,Joaquin Barrios Polo,Olaya Herrera,B1,Pico_Tarde,Sabado,1,74,Despejado,5,Normal
+TM-0035,Olaya Herrera,La Union,B1,Pico_Manana,Laboral,0,84,Arroyo_Alerta,4,Retrasado
+TM-0036,Joaquin Barrios Polo,Olaya Herrera,B1,Pico_Manana,Domingo_Festivo,1,80,Lluvia_Moderada,5,Retrasado
+TM-0037,Hospital,La Union,R1-B1,Nocturna,Laboral,1,32,Despejado,19,Normal
+TM-0038,Hospital,Chiquinquira,R1,Pico_Manana,Laboral,0,81,Lluvia_Moderada,4,Retrasado
+TM-0039,Joe Arroyo,La Catedral,R1,Valle,Laboral,0,43,Lluvia_Moderada,7,Normal
+TM-0040,Joe Arroyo,Hospital,R1,Pico_Manana,Domingo_Festivo,0,56,Despejado,16,Normal
+TM-0041,Joe Arroyo,La Union,R1-B1,Nocturna,Laboral,1,33,Despejado,35,Normal
+TM-0042,La Catedral,Parque Cultural del Caribe,R1,Valle,Sabado,0,29,Despejado,4,Normal
+TM-0043,Joe Arroyo,La Union,R1-B1,Pico_Manana,Laboral,1,89,Lluvia_Moderada,35,Retrasado
+TM-0044,Joe Arroyo,La Catedral,R1,Valle,Laboral,0,40,Arroyo_Alerta,7,Retrasado
+TM-0045,Joe Arroyo,La Union,R1-B1,Pico_Manana,Sabado,1,63,Arroyo_Alerta,35,Retrasado
+TM-0046,Joe Arroyo,La Union,R1-B1,Valle,Laboral,1,34,Despejado,35,Normal
+TM-0047,Joe Arroyo,Hospital,R1,Pico_Manana,Domingo_Festivo,0,56,Despejado,16,Normal
+TM-0048,Joe Arroyo,Hospital,R1,Pico_Manana,Sabado,0,77,Despejado,16,Normal
+TM-0049,Parque Cultural del Caribe,Hospital,R1,Pico_Tarde,Laboral,0,69,Despejado,5,Normal
+TM-0050,Joe Arroyo,La Union,R1-B1,Pico_Tarde,Laboral,1,91,Despejado,35,Retrasado
+TM-0051,La Catedral,Parque Cultural del Caribe,R1,Nocturna,Laboral,0,17,Despejado,4,Normal
+TM-0052,Joe Arroyo,La Union,R1-B1,Pico_Tarde,Laboral,1,76,Despejado,35,Retrasado
+TM-0053,Hospital,Chiquinquira,R1,Pico_Tarde,Laboral,0,87,Despejado,4,Normal
+TM-0054,Joaquin Barrios Polo,Olaya Herrera,B1,Valle,Laboral,1,42,Despejado,5,Normal
+TM-0055,Joe Arroyo,Hospital,R1,Valle,Laboral,0,55,Despejado,16,Normal
+TM-0056,Hospital,La Union,R1-B1,Valle,Laboral,1,37,Lluvia_Moderada,19,Normal
+TM-0057,Joaquin Barrios Polo,Olaya Herrera,B1,Valle,Laboral,1,60,Despejado,5,Normal
+TM-0058,Joe Arroyo,La Union,R1-B1,Valle,Laboral,1,33,Despejado,35,Normal
+TM-0059,Joe Arroyo,La Catedral,R1,Valle,Domingo_Festivo,0,39,Despejado,7,Normal
+TM-0060,Hospital,La Union,R1-B1,Nocturna,Sabado,1,15,Lluvia_Moderada,19,Normal
+TM-0061,Olaya Herrera,La Union,B1,Valle,Laboral,0,59,Despejado,4,Normal
+TM-0062,Hospital,La Union,R1-B1,Pico_Manana,Laboral,1,76,Despejado,19,Retrasado
+TM-0063,Chiquinquira,Joaquin Barrios Polo,R1,Pico_Manana,Laboral,0,88,Despejado,6,Normal
+TM-0064,Joe Arroyo,Hospital,R1,Pico_Manana,Sabado,0,78,Despejado,16,Normal
+TM-0065,Olaya Herrera,La Union,B1,Pico_Manana,Laboral,0,97,Despejado,4,Normal
+TM-0066,Chiquinquira,Joaquin Barrios Polo,R1,Pico_Tarde,Laboral,0,73,Despejado,6,Normal
+TM-0067,La Catedral,Parque Cultural del Caribe,R1,Valle,Sabado,0,30,Lluvia_Moderada,4,Normal
+TM-0068,Joe Arroyo,La Union,R1-B1,Valle,Sabado,1,15,Despejado,35,Normal
+TM-0069,Joe Arroyo,Hospital,R1,Nocturna,Sabado,0,21,Despejado,16,Normal
+TM-0070,Joe Arroyo,La Union,R1-B1,Nocturna,Laboral,1,23,Despejado,35,Normal
+TM-0071,Joaquin Barrios Polo,Olaya Herrera,B1,Valle,Laboral,1,22,Despejado,5,Normal
+TM-0072,Olaya Herrera,La Union,B1,Pico_Tarde,Sabado,0,44,Despejado,4,Normal
+TM-0073,La Catedral,Parque Cultural del Caribe,R1,Valle,Laboral,0,48,Despejado,4,Normal
+TM-0074,Joe Arroyo,Hospital,R1,Pico_Tarde,Sabado,0,67,Despejado,16,Normal
+TM-0075,Hospital,La Union,R1-B1,Valle,Laboral,1,43,Despejado,19,Normal
+TM-0076,Joe Arroyo,La Union,R1-B1,Nocturna,Laboral,1,44,Despejado,35,Normal
+TM-0077,La Catedral,Parque Cultural del Caribe,R1,Nocturna,Sabado,0,15,Despejado,4,Normal
+TM-0078,Olaya Herrera,La Union,B1,Pico_Tarde,Domingo_Festivo,0,88,Despejado,4,Normal
+TM-0079,Hospital,La Union,R1-B1,Valle,Laboral,1,46,Despejado,19,Normal
+TM-0080,Joe Arroyo,La Catedral,R1,Pico_Tarde,Laboral,0,72,Despejado,7,Normal
+TM-0081,Joe Arroyo,La Catedral,R1,Nocturna,Sabado,0,15,Despejado,7,Normal
+TM-0082,Joe Arroyo,La Catedral,R1,Valle,Sabado,0,31,Despejado,7,Normal
+TM-0083,Olaya Herrera,La Union,B1,Nocturna,Laboral,0,28,Despejado,4,Normal
+TM-0084,Hospital,La Union,R1-B1,Valle,Domingo_Festivo,1,27,Despejado,19,Normal
+TM-0085,Joe Arroyo,La Catedral,R1,Valle,Laboral,0,30,Lluvia_Moderada,7,Normal
+TM-0086,Parque Cultural del Caribe,Hospital,R1,Valle,Sabado,0,31,Arroyo_Alerta,5,Normal
+TM-0087,Hospital,La Union,R1-B1,Pico_Tarde,Laboral,1,93,Despejado,19,Retrasado
+TM-0088,Joaquin Barrios Polo,Olaya Herrera,B1,Nocturna,Laboral,1,21,Lluvia_Moderada,5,Normal
+TM-0089,Joe Arroyo,La Catedral,R1,Pico_Tarde,Domingo_Festivo,0,68,Despejado,7,Normal
+TM-0090,Joe Arroyo,La Catedral,R1,Valle,Domingo_Festivo,0,39,Lluvia_Moderada,7,Normal
+TM-0091,Hospital,Chiquinquira,R1,Valle,Domingo_Festivo,0,34,Despejado,4,Normal
+TM-0092,Parque Cultural del Caribe,Hospital,R1,Pico_Manana,Laboral,0,76,Arroyo_Alerta,5,Retrasado
+TM-0093,Chiquinquira,Joaquin Barrios Polo,R1,Pico_Tarde,Laboral,0,83,Arroyo_Alerta,6,Retrasado
+TM-0094,Chiquinquira,Joaquin Barrios Polo,R1,Pico_Manana,Laboral,0,80,Despejado,6,Normal
+TM-0095,Joe Arroyo,La Union,R1-B1,Valle,Laboral,1,44,Despejado,35,Normal
+TM-0096,Joe Arroyo,La Union,R1-B1,Pico_Manana,Laboral,1,68,Despejado,35,Retrasado
+TM-0097,Joe Arroyo,La Union,R1-B1,Pico_Manana,Laboral,1,70,Despejado,35,Retrasado
+TM-0098,Hospital,Chiquinquira,R1,Pico_Tarde,Laboral,0,86,Despejado,4,Normal
+TM-0099,Parque Cultural del Caribe,Hospital,R1,Pico_Manana,Laboral,0,100,Despejado,5,Retrasado
+TM-0100,Joe Arroyo,La Union,R1-B1,Pico_Tarde,Domingo_Festivo,1,64,Arroyo_Alerta,35,Retrasado
+TM-0101,Joe Arroyo,Hospital,R1,Pico_Tarde,Laboral,0,86,Lluvia_Moderada,16,Retrasado
+TM-0102,Hospital,La Union,R1-B1,Valle,Laboral,1,41,Despejado,19,Normal
+TM-0103,Joe Arroyo,Hospital,R1,Pico_Tarde,Laboral,0,65,Lluvia_Moderada,16,Normal
+TM-0104,Chiquinquira,Joaquin Barrios Polo,R1,Valle,Laboral,0,15,Despejado,6,Normal
+TM-0105,Joaquin Barrios Polo,Olaya Herrera,B1,Nocturna,Sabado,1,19,Despejado,5,Normal
+TM-0106,La Catedral,Parque Cultural del Caribe,R1,Pico_Manana,Laboral,0,87,Despejado,4,Retrasado
+TM-0107,Joe Arroyo,Hospital,R1,Valle,Laboral,0,61,Lluvia_Moderada,16,Normal
+TM-0108,Joe Arroyo,La Union,R1-B1,Pico_Tarde,Domingo_Festivo,1,79,Despejado,35,Retrasado
+TM-0109,Hospital,La Union,R1-B1,Valle,Sabado,1,45,Despejado,19,Normal
+TM-0110,Joe Arroyo,La Union,R1-B1,Valle,Domingo_Festivo,1,15,Despejado,35,Normal
+TM-0111,La Catedral,Parque Cultural del Caribe,R1,Pico_Manana,Laboral,0,72,Despejado,4,Normal
+TM-0112,Parque Cultural del Caribe,Hospital,R1,Pico_Tarde,Laboral,0,77,Despejado,5,Normal
+TM-0113,Joe Arroyo,Hospital,R1,Valle,Laboral,0,51,Despejado,16,Normal
+TM-0114,Joe Arroyo,La Union,R1-B1,Pico_Manana,Sabado,1,64,Lluvia_Moderada,35,Retrasado
+TM-0115,Chiquinquira,Joaquin Barrios Polo,R1,Pico_Manana,Domingo_Festivo,0,56,Despejado,6,Normal
+TM-0116,Joe Arroyo,La Catedral,R1,Nocturna,Laboral,0,39,Despejado,7,Normal
+TM-0117,Hospital,Chiquinquira,R1,Valle,Domingo_Festivo,0,31,Despejado,4,Normal
+TM-0118,La Catedral,Parque Cultural del Caribe,R1,Valle,Laboral,0,46,Lluvia_Moderada,4,Normal
+TM-0119,Joe Arroyo,Hospital,R1,Pico_Tarde,Laboral,0,83,Lluvia_Moderada,16,Normal
+TM-0120,Joaquin Barrios Polo,Olaya Herrera,B1,Nocturna,Sabado,1,22,Lluvia_Moderada,5,Normal
+TM-0121,Joaquin Barrios Polo,Olaya Herrera,B1,Pico_Manana,Laboral,1,96,Despejado,5,Retrasado
+TM-0122,La Catedral,Parque Cultural del Caribe,R1,Valle,Sabado,0,25,Lluvia_Moderada,4,Normal
+TM-0123,Joe Arroyo,La Catedral,R1,Valle,Sabado,0,38,Despejado,7,Normal
+TM-0124,Hospital,La Union,R1-B1,Nocturna,Laboral,1,42,Lluvia_Moderada,19,Normal
+TM-0125,Parque Cultural del Caribe,Hospital,R1,Pico_Tarde,Domingo_Festivo,0,69,Lluvia_Moderada,5,Normal
+TM-0126,Joe Arroyo,La Catedral,R1,Valle,Laboral,0,30,Despejado,7,Normal
+TM-0127,Olaya Herrera,La Union,B1,Nocturna,Sabado,0,17,Lluvia_Moderada,4,Normal
+TM-0128,Joe Arroyo,La Union,R1-B1,Pico_Tarde,Domingo_Festivo,1,67,Despejado,35,Retrasado
+TM-0129,Parque Cultural del Caribe,Hospital,R1,Valle,Laboral,0,58,Lluvia_Moderada,5,Normal
+TM-0130,Parque Cultural del Caribe,Hospital,R1,Nocturna,Laboral,0,25,Lluvia_Moderada,5,Normal
+TM-0131,Joe Arroyo,Hospital,R1,Pico_Manana,Laboral,0,68,Lluvia_Moderada,16,Normal
+TM-0132,Olaya Herrera,La Union,B1,Valle,Sabado,0,50,Lluvia_Moderada,4,Normal
+TM-0133,Olaya Herrera,La Union,B1,Pico_Manana,Laboral,0,62,Despejado,4,Normal
+TM-0134,Joe Arroyo,La Catedral,R1,Nocturna,Laboral,0,46,Despejado,7,Normal
+TM-0135,Joe Arroyo,La Catedral,R1,Valle,Laboral,0,46,Despejado,7,Normal
+TM-0136,Hospital,La Union,R1-B1,Pico_Manana,Domingo_Festivo,1,55,Lluvia_Moderada,19,Retrasado
+TM-0137,Joe Arroyo,La Union,R1-B1,Nocturna,Laboral,1,34,Despejado,35,Normal
+TM-0138,Hospital,Chiquinquira,R1,Pico_Tarde,Laboral,0,72,Despejado,4,Normal
+TM-0139,Hospital,La Union,R1-B1,Valle,Laboral,1,48,Lluvia_Moderada,19,Normal
+TM-0140,Joe Arroyo,La Catedral,R1,Pico_Tarde,Sabado,0,71,Despejado,7,Normal
+TM-0141,Joe Arroyo,La Union,R1-B1,Pico_Tarde,Sabado,1,60,Arroyo_Alerta,35,Retrasado
+TM-0142,Chiquinquira,Joaquin Barrios Polo,R1,Pico_Manana,Laboral,0,75,Despejado,6,Normal
+TM-0143,Joe Arroyo,Hospital,R1,Pico_Manana,Laboral,0,71,Arroyo_Alerta,16,Retrasado
+TM-0144,Parque Cultural del Caribe,Hospital,R1,Valle,Laboral,0,42,Despejado,5,Normal
+TM-0145,Joe Arroyo,Hospital,R1,Valle,Laboral,0,55,Despejado,16,Normal
+TM-0146,Hospital,La Union,R1-B1,Valle,Laboral,1,51,Despejado,19,Normal
+TM-0147,La Catedral,Parque Cultural del Caribe,R1,Valle,Domingo_Festivo,0,27,Despejado,4,Normal
+TM-0148,Parque Cultural del Caribe,Hospital,R1,Valle,Laboral,0,34,Lluvia_Moderada,5,Normal
+TM-0149,Joaquin Barrios Polo,Olaya Herrera,B1,Valle,Laboral,1,35,Despejado,5,Normal
+TM-0150,Hospital,Chiquinquira,R1,Valle,Domingo_Festivo,0,18,Despejado,4,Normal
+TM-0151,Hospital,La Union,R1-B1,Valle,Laboral,1,47,Despejado,19,Normal
+TM-0152,Joe Arroyo,La Catedral,R1,Valle,Laboral,0,22,Despejado,7,Normal
+TM-0153,Chiquinquira,Joaquin Barrios Polo,R1,Pico_Manana,Laboral,0,80,Lluvia_Moderada,6,Retrasado
+TM-0154,Parque Cultural del Caribe,Hospital,R1,Pico_Tarde,Laboral,0,71,Lluvia_Moderada,5,Normal
+TM-0155,Parque Cultural del Caribe,Hospital,R1,Nocturna,Laboral,0,47,Despejado,5,Normal
+TM-0156,Joe Arroyo,La Catedral,R1,Pico_Tarde,Laboral,0,84,Lluvia_Moderada,7,Retrasado
+TM-0157,Parque Cultural del Caribe,Hospital,R1,Pico_Manana,Laboral,0,83,Despejado,5,Normal
+TM-0158,Joe Arroyo,Hospital,R1,Valle,Laboral,0,61,Lluvia_Moderada,16,Normal
+TM-0159,Hospital,Chiquinquira,R1,Valle,Domingo_Festivo,0,30,Despejado,4,Normal
+TM-0160,Joe Arroyo,Hospital,R1,Pico_Tarde,Laboral,0,66,Despejado,16,Normal
+TM-0161,Parque Cultural del Caribe,Hospital,R1,Valle,Domingo_Festivo,0,30,Despejado,5,Normal
+TM-0162,Joaquin Barrios Polo,Olaya Herrera,B1,Nocturna,Laboral,1,28,Despejado,5,Normal
+TM-0163,Joe Arroyo,Hospital,R1,Pico_Manana,Laboral,0,62,Despejado,16,Normal
+TM-0164,La Catedral,Parque Cultural del Caribe,R1,Pico_Manana,Laboral,0,80,Lluvia_Moderada,4,Retrasado
+TM-0165,Olaya Herrera,La Union,B1,Pico_Manana,Laboral,0,92,Despejado,4,Retrasado
+TM-0166,Joe Arroyo,Hospital,R1,Pico_Tarde,Domingo_Festivo,0,67,Despejado,16,Normal
+TM-0167,Joe Arroyo,La Union,R1-B1,Pico_Tarde,Laboral,1,73,Despejado,35,Retrasado
+TM-0168,Joe Arroyo,Hospital,R1,Pico_Manana,Sabado,0,53,Despejado,16,Normal
+TM-0169,Parque Cultural del Caribe,Hospital,R1,Valle,Domingo_Festivo,0,18,Arroyo_Alerta,5,Retrasado
+TM-0170,Hospital,Chiquinquira,R1,Pico_Tarde,Domingo_Festivo,0,63,Despejado,4,Normal
+TM-0171,Joe Arroyo,La Catedral,R1,Pico_Tarde,Sabado,0,53,Despejado,7,Normal
+TM-0172,Joe Arroyo,Hospital,R1,Nocturna,Sabado,0,29,Despejado,16,Normal
+TM-0173,Chiquinquira,Joaquin Barrios Polo,R1,Valle,Domingo_Festivo,0,47,Despejado,6,Normal
+TM-0174,Joe Arroyo,La Union,R1-B1,Pico_Manana,Laboral,1,88,Despejado,35,Retrasado
+TM-0175,Hospital,Chiquinquira,R1,Pico_Tarde,Domingo_Festivo,0,74,Despejado,4,Normal
+TM-0176,Hospital,Chiquinquira,R1,Pico_Manana,Laboral,0,84,Despejado,4,Normal
+TM-0177,Joe Arroyo,La Catedral,R1,Nocturna,Laboral,0,29,Despejado,7,Normal
+TM-0178,Joaquin Barrios Polo,Olaya Herrera,B1,Valle,Laboral,1,40,Despejado,5,Normal
+TM-0179,Joe Arroyo,La Catedral,R1,Valle,Laboral,0,52,Despejado,7,Normal
+TM-0180,Parque Cultural del Caribe,Hospital,R1,Pico_Manana,Laboral,0,77,Despejado,5,Retrasado
+TM-0181,Hospital,Chiquinquira,R1,Nocturna,Domingo_Festivo,0,15,Arroyo_Alerta,4,Retrasado
+TM-0182,Hospital,Chiquinquira,R1,Valle,Laboral,0,40,Despejado,4,Normal
+TM-0183,Chiquinquira,Joaquin Barrios Polo,R1,Pico_Tarde,Laboral,0,75,Despejado,6,Normal
+TM-0184,Joe Arroyo,La Catedral,R1,Valle,Domingo_Festivo,0,21,Despejado,7,Normal
+TM-0185,Joe Arroyo,Hospital,R1,Pico_Manana,Laboral,0,78,Lluvia_Moderada,16,Retrasado
+TM-0186,Joe Arroyo,La Catedral,R1,Nocturna,Laboral,0,17,Lluvia_Moderada,7,Normal
+TM-0187,Hospital,Chiquinquira,R1,Pico_Tarde,Laboral,0,85,Despejado,4,Normal
+TM-0188,La Catedral,Parque Cultural del Caribe,R1,Pico_Tarde,Domingo_Festivo,0,55,Lluvia_Moderada,4,Normal
+TM-0189,Joaquin Barrios Polo,Olaya Herrera,B1,Valle,Laboral,1,36,Despejado,5,Normal
+TM-0190,Joe Arroyo,La Catedral,R1,Pico_Tarde,Laboral,0,78,Despejado,7,Normal
+TM-0191,Hospital,Chiquinquira,R1,Pico_Manana,Laboral,0,84,Despejado,4,Normal
+TM-0192,Joe Arroyo,La Catedral,R1,Nocturna,Laboral,0,18,Despejado,7,Normal
+TM-0193,La Catedral,Parque Cultural del Caribe,R1,Valle,Laboral,0,53,Arroyo_Alerta,4,Retrasado
+TM-0194,Joe Arroyo,La Union,R1-B1,Pico_Manana,Laboral,1,83,Despejado,35,Retrasado
+TM-0195,Hospital,La Union,R1-B1,Pico_Tarde,Sabado,1,69,Despejado,19,Normal
+TM-0196,Hospital,La Union,R1-B1,Valle,Laboral,1,40,Despejado,19,Normal
+TM-0197,Olaya Herrera,La Union,B1,Pico_Tarde,Sabado,0,66,Despejado,4,Normal
+TM-0198,Joaquin Barrios Polo,Olaya Herrera,B1,Pico_Tarde,Laboral,1,77,Arroyo_Alerta,5,Retrasado
+TM-0199,Hospital,La Union,R1-B1,Pico_Manana,Laboral,1,78,Despejado,19,Retrasado
+TM-0200,Chiquinquira,Joaquin Barrios Polo,R1,Nocturna,Laboral,0,41,Lluvia_Moderada,6,Normal
+TM-0201,Hospital,Chiquinquira,R1,Pico_Manana,Laboral,0,64,Arroyo_Alerta,4,Retrasado
+TM-0202,Joaquin Barrios Polo,Olaya Herrera,B1,Pico_Tarde,Sabado,1,50,Despejado,5,Normal
+TM-0203,Parque Cultural del Caribe,Hospital,R1,Pico_Tarde,Domingo_Festivo,0,60,Despejado,5,Normal
+TM-0204,La Catedral,Parque Cultural del Caribe,R1,Nocturna,Laboral,0,28,Lluvia_Moderada,4,Normal
+TM-0205,Hospital,La Union,R1-B1,Pico_Tarde,Laboral,1,88,Arroyo_Alerta,19,Retrasado
+TM-0206,La Catedral,Parque Cultural del Caribe,R1,Valle,Laboral,0,45,Despejado,4,Normal
+TM-0207,Hospital,La Union,R1-B1,Pico_Tarde,Sabado,1,68,Despejado,19,Retrasado
+TM-0208,Hospital,La Union,R1-B1,Valle,Sabado,1,19,Lluvia_Moderada,19,Normal
+TM-0209,Joe Arroyo,La Union,R1-B1,Valle,Laboral,1,51,Despejado,35,Normal
+TM-0210,Parque Cultural del Caribe,Hospital,R1,Nocturna,Laboral,0,15,Despejado,5,Normal
+TM-0211,Joe Arroyo,Hospital,R1,Pico_Tarde,Laboral,0,90,Despejado,16,Normal
+TM-0212,Joe Arroyo,Hospital,R1,Pico_Manana,Sabado,0,59,Despejado,16,Normal
+TM-0213,Joe Arroyo,Hospital,R1,Pico_Tarde,Laboral,0,86,Arroyo_Alerta,16,Retrasado
+TM-0214,Hospital,Chiquinquira,R1,Pico_Manana,Laboral,0,72,Despejado,4,Normal
+TM-0215,Hospital,La Union,R1-B1,Nocturna,Domingo_Festivo,1,19,Lluvia_Moderada,19,Normal
+TM-0216,Joe Arroyo,La Catedral,R1,Pico_Tarde,Sabado,0,51,Despejado,7,Normal
+TM-0217,Olaya Herrera,La Union,B1,Pico_Tarde,Laboral,0,84,Despejado,4,Normal
+TM-0218,Hospital,Chiquinquira,R1,Valle,Sabado,0,23,Lluvia_Moderada,4,Normal
+TM-0219,Hospital,Chiquinquira,R1,Valle,Sabado,0,29,Lluvia_Moderada,4,Normal
+TM-0220,Olaya Herrera,La Union,B1,Valle,Laboral,0,35,Arroyo_Alerta,4,Retrasado
+TM-0221,Joe Arroyo,La Union,R1-B1,Pico_Manana,Laboral,1,94,Arroyo_Alerta,35,Retrasado
+TM-0222,Olaya Herrera,La Union,B1,Valle,Sabado,0,31,Despejado,4,Normal
+TM-0223,Parque Cultural del Caribe,Hospital,R1,Valle,Sabado,0,27,Despejado,5,Normal
+TM-0224,Joaquin Barrios Polo,Olaya Herrera,B1,Pico_Manana,Sabado,1,58,Despejado,5,Normal
+TM-0225,Joe Arroyo,La Catedral,R1,Pico_Manana,Laboral,0,89,Lluvia_Moderada,7,Normal
+TM-0226,Hospital,Chiquinquira,R1,Pico_Manana,Laboral,0,85,Despejado,4,Normal
+TM-0227,Joe Arroyo,Hospital,R1,Pico_Tarde,Sabado,0,78,Lluvia_Moderada,16,Retrasado
+TM-0228,Hospital,Chiquinquira,R1,Pico_Tarde,Sabado,0,62,Despejado,4,Normal
+TM-0229,Parque Cultural del Caribe,Hospital,R1,Nocturna,Laboral,0,33,Despejado,5,Normal
+TM-0230,Parque Cultural del Caribe,Hospital,R1,Valle,Laboral,0,42,Despejado,5,Normal
+TM-0231,Joe Arroyo,La Catedral,R1,Pico_Tarde,Sabado,0,62,Despejado,7,Normal
+TM-0232,Joe Arroyo,La Catedral,R1,Pico_Tarde,Laboral,0,93,Lluvia_Moderada,7,Normal
+TM-0233,Chiquinquira,Joaquin Barrios Polo,R1,Pico_Tarde,Laboral,0,79,Lluvia_Moderada,6,Retrasado
+TM-0234,Joaquin Barrios Polo,Olaya Herrera,B1,Pico_Manana,Laboral,1,74,Despejado,5,Retrasado
+TM-0235,Olaya Herrera,La Union,B1,Valle,Laboral,0,55,Despejado,4,Normal
+TM-0236,Joe Arroyo,La Catedral,R1,Pico_Manana,Domingo_Festivo,0,59,Despejado,7,Normal
+TM-0237,La Catedral,Parque Cultural del Caribe,R1,Pico_Manana,Domingo_Festivo,0,40,Arroyo_Alerta,4,Retrasado
+TM-0238,Chiquinquira,Joaquin Barrios Polo,R1,Valle,Sabado,0,15,Despejado,6,Normal
+TM-0239,Joe Arroyo,La Catedral,R1,Pico_Manana,Sabado,0,60,Lluvia_Moderada,7,Normal
+TM-0240,Joaquin Barrios Polo,Olaya Herrera,B1,Pico_Tarde,Laboral,1,70,Despejado,5,Normal
+TM-0241,Parque Cultural del Caribe,Hospital,R1,Pico_Tarde,Laboral,0,83,Despejado,5,Retrasado
+TM-0242,La Catedral,Parque Cultural del Caribe,R1,Valle,Laboral,0,51,Despejado,4,Normal
+TM-0243,Hospital,Chiquinquira,R1,Valle,Domingo_Festivo,0,36,Despejado,4,Normal
+TM-0244,Hospital,La Union,R1-B1,Pico_Manana,Laboral,1,87,Arroyo_Alerta,19,Retrasado
+TM-0245,Hospital,Chiquinquira,R1,Pico_Manana,Laboral,0,94,Despejado,4,Normal
+TM-0246,Hospital,La Union,R1-B1,Valle,Laboral,1,43,Despejado,19,Normal
+TM-0247,Olaya Herrera,La Union,B1,Valle,Laboral,0,67,Despejado,4,Normal
+TM-0248,Hospital,Chiquinquira,R1,Pico_Tarde,Laboral,0,72,Lluvia_Moderada,4,Normal
+TM-0249,Olaya Herrera,La Union,B1,Valle,Laboral,0,33,Despejado,4,Normal
+TM-0250,La Catedral,Parque Cultural del Caribe,R1,Pico_Tarde,Sabado,0,72,Despejado,4,Normal
+TM-0251,Chiquinquira,Joaquin Barrios Polo,R1,Pico_Manana,Laboral,0,85,Arroyo_Alerta,6,Retrasado
+TM-0252,Joe Arroyo,La Union,R1-B1,Valle,Domingo_Festivo,1,30,Despejado,35,Normal
+TM-0253,Hospital,La Union,R1-B1,Pico_Manana,Laboral,1,86,Despejado,19,Retrasado
+TM-0254,Joe Arroyo,La Union,R1-B1,Nocturna,Laboral,1,24,Despejado,35,Normal
+TM-0255,Chiquinquira,Joaquin Barrios Polo,R1,Pico_Tarde,Domingo_Festivo,0,63,Arroyo_Alerta,6,Retrasado
+TM-0256,Joe Arroyo,Hospital,R1,Pico_Manana,Laboral,0,83,Despejado,16,Normal
+TM-0257,Hospital,Chiquinquira,R1,Valle,Laboral,0,62,Despejado,4,Normal
+TM-0258,Hospital,Chiquinquira,R1,Pico_Tarde,Laboral,0,75,Despejado,4,Normal
+TM-0259,Joe Arroyo,Hospital,R1,Valle,Sabado,0,36,Arroyo_Alerta,16,Retrasado
+TM-0260,La Catedral,Parque Cultural del Caribe,R1,Valle,Domingo_Festivo,0,33,Despejado,4,Normal
+TM-0261,Joe Arroyo,La Union,R1-B1,Valle,Laboral,1,48,Despejado,35,Normal
+TM-0262,Joe Arroyo,La Catedral,R1,Pico_Tarde,Domingo_Festivo,0,72,Despejado,7,Normal
+TM-0263,Chiquinquira,Joaquin Barrios Polo,R1,Pico_Tarde,Laboral,0,100,Lluvia_Moderada,6,Retrasado
+TM-0264,Hospital,La Union,R1-B1,Valle,Laboral,1,23,Lluvia_Moderada,19,Normal
+TM-0265,Parque Cultural del Caribe,Hospital,R1,Nocturna,Domingo_Festivo,0,15,Lluvia_Moderada,5,Normal
+TM-0266,Joe Arroyo,La Union,R1-B1,Nocturna,Laboral,1,36,Despejado,35,Normal
+TM-0267,Joaquin Barrios Polo,Olaya Herrera,B1,Pico_Manana,Domingo_Festivo,1,77,Despejado,5,Retrasado
+TM-0268,Joe Arroyo,La Union,R1-B1,Pico_Manana,Laboral,1,73,Lluvia_Moderada,35,Retrasado
+TM-0269,Joe Arroyo,La Catedral,R1,Valle,Domingo_Festivo,0,33,Despejado,7,Normal
+TM-0270,Joaquin Barrios Polo,Olaya Herrera,B1,Pico_Tarde,Laboral,1,79,Despejado,5,Retrasado
+TM-0271,Joe Arroyo,Hospital,R1,Valle,Laboral,0,29,Despejado,16,Normal
+TM-0272,Chiquinquira,Joaquin Barrios Polo,R1,Valle,Laboral,0,53,Despejado,6,Normal
+TM-0273,La Catedral,Parque Cultural del Caribe,R1,Pico_Tarde,Domingo_Festivo,0,71,Despejado,4,Normal
+TM-0274,Joe Arroyo,La Union,R1-B1,Pico_Tarde,Laboral,1,84,Despejado,35,Retrasado
+TM-0275,Parque Cultural del Caribe,Hospital,R1,Nocturna,Domingo_Festivo,0,15,Despejado,5,Normal
+TM-0276,Joaquin Barrios Polo,Olaya Herrera,B1,Nocturna,Laboral,1,17,Arroyo_Alerta,5,Retrasado
+TM-0277,Joe Arroyo,La Union,R1-B1,Valle,Sabado,1,26,Despejado,35,Normal
+TM-0278,Joe Arroyo,La Catedral,R1,Pico_Manana,Laboral,0,89,Despejado,7,Normal
+TM-0279,La Catedral,Parque Cultural del Caribe,R1,Valle,Laboral,0,33,Despejado,4,Normal
+TM-0280,La Catedral,Parque Cultural del Caribe,R1,Nocturna,Sabado,0,23,Lluvia_Moderada,4,Normal
+TM-0281,Olaya Herrera,La Union,B1,Nocturna,Laboral,0,35,Lluvia_Moderada,4,Normal
+TM-0282,Hospital,Chiquinquira,R1,Nocturna,Domingo_Festivo,0,15,Lluvia_Moderada,4,Normal
+TM-0283,Chiquinquira,Joaquin Barrios Polo,R1,Pico_Manana,Laboral,0,92,Despejado,6,Normal
+TM-0284,Joe Arroyo,Hospital,R1,Pico_Tarde,Laboral,0,94,Arroyo_Alerta,16,Retrasado
+TM-0285,Joe Arroyo,La Catedral,R1,Valle,Laboral,0,51,Arroyo_Alerta,7,Retrasado
+TM-0286,Hospital,Chiquinquira,R1,Nocturna,Domingo_Festivo,0,15,Despejado,4,Normal
+TM-0287,Hospital,Chiquinquira,R1,Valle,Laboral,0,47,Despejado,4,Normal
+TM-0288,Parque Cultural del Caribe,Hospital,R1,Pico_Tarde,Laboral,0,100,Lluvia_Moderada,5,Retrasado
+TM-0289,Olaya Herrera,La Union,B1,Nocturna,Laboral,0,52,Despejado,4,Normal
+TM-0290,Chiquinquira,Joaquin Barrios Polo,R1,Nocturna,Laboral,0,27,Lluvia_Moderada,6,Normal
+TM-0291,Chiquinquira,Joaquin Barrios Polo,R1,Valle,Sabado,0,38,Despejado,6,Normal
+TM-0292,Hospital,La Union,R1-B1,Pico_Tarde,Laboral,1,70,Arroyo_Alerta,19,Retrasado
+TM-0293,Hospital,La Union,R1-B1,Pico_Manana,Laboral,1,75,Despejado,19,Retrasado
+TM-0294,Parque Cultural del Caribe,Hospital,R1,Pico_Manana,Laboral,0,83,Despejado,5,Normal
+TM-0295,Joe Arroyo,Hospital,R1,Valle,Laboral,0,68,Despejado,16,Normal
+TM-0296,Joe Arroyo,La Catedral,R1,Nocturna,Laboral,0,35,Despejado,7,Normal
+TM-0297,Joe Arroyo,Hospital,R1,Pico_Tarde,Laboral,0,100,Despejado,16,Retrasado
+TM-0298,Joe Arroyo,Hospital,R1,Valle,Sabado,0,22,Despejado,16,Normal
+TM-0299,Joe Arroyo,Hospital,R1,Pico_Manana,Sabado,0,52,Despejado,16,Normal
+TM-0300,Chiquinquira,Joaquin Barrios Polo,R1,Valle,Sabado,0,41,Despejado,6,Normal
